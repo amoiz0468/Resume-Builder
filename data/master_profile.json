@@ -1,0 +1,486 @@
+{
+  "schema_version": "1.0.0",
+  "source_documents": [
+    "DevOps & Software Factory CV (EN)",
+    "Junior Software Engineer – TypeScript, Python, LangGraph, Claude API, Vue.js CV (FR)",
+    "Backend Software Engineer CV (EN)",
+    "Front-End Engineer CV (EN)",
+    "Full Stack – Cloud & IA CV (EN)"
+  ],
+  "personal": {
+    "full_name": "Muhammad Abdul Moiz",
+    "location": "Paris, France",
+    "mobility": "Open to Hybrid / Relocation",
+    "phone": "07 59 24 79 11",
+    "email": "amoiz0468@gmail.com",
+    "linkedin": "https://linkedin.com/in/moizghauri",
+    "linkedin_display": "linkedin.com/in/moizghauri",
+    "github": "https://github.com/amoiz0468",
+    "github_display": "github.com/amoiz0468",
+    "availability": "Seeking a 12-month apprenticeship (alternance) or internship leading to alternance starting September 2026"
+  },
+  "summary_angles": {
+    "default": "Software Engineer pursuing an MSc in IT at EPITECH Paris, seeking a 12-month apprenticeship (alternance) starting September 2026. Proven experience across full-stack web development (TypeScript, React, Vue 3, Python, Django, FastAPI, Node.js), cloud and DevOps automation (Docker, AWS, GCP, GitLab CI, GitHub Actions), and production generative AI pipelines (LangGraph, LangChain, Anthropic Claude API, OpenAI API).",
+    "backend": "Backend Software Engineer pursuing an MSc in IT at EPITECH Paris, seeking a 12-month apprenticeship starting September 2026. Experience building scalable RESTful APIs, automating operational workflows, and deploying containerised services on AWS and GCP using Python, Django, FastAPI, Node.js, PostgreSQL, and Docker.",
+    "fullstack": "Full-Stack Software Engineer pursuing an MSc in IT at EPITECH Paris, seeking an apprenticeship starting September 2026. Hands-on proficiency across the complete application lifecycle — front-end (React, Vue 3, TypeScript), back-end (Python, FastAPI, Django, Node.js), data layers (PostgreSQL, MongoDB, DynamoDB), multi-cloud CI/CD (AWS, GCP, Docker), and production generative AI integrations.",
+    "frontend": "Front-End Engineer pursuing an MSc in IT at EPITECH Paris, seeking an internship leading to alternance starting September 2026. Focused on the React, Vue 3, and TypeScript ecosystem to build responsive, modular component interfaces for real-time WebSocket systems and AI applications.",
+    "devops": "DevOps Engineer pursuing an MSc in IT at EPITECH Paris, seeking an alternance starting September 2026. Proven experience building and optimising CI/CD pipelines (GitLab CI, GitHub Actions YAML), implementing automated quality gates (SonarQube, linting), managing Docker container lifecycles on AWS and GCP, automating operations with Shell/Bash and Python, and tracking DORA Metrics.",
+    "ai": "AI & Software Engineer pursuing an MSc in IT at EPITECH Paris, seeking an alternance starting September 2026. Production experience building multi-step agentic workflows and LLM pipelines with Python, LangGraph, LangChain, Anthropic API (Claude), OpenAI API, Gemini Pro, and RAG, delivered cleanly with tested APIs, TypeScript frontends, Docker, and CI/CD."
+  },
+  "education": [
+    {
+      "id": "edu-epitech",
+      "degree": "Master of Science in Information Technology",
+      "institution": "EPITECH Paris",
+      "location": "Paris, France",
+      "dates": "2025 – 2027"
+    },
+    {
+      "id": "edu-fast",
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "FAST-NUCES",
+      "location": "Pakistan",
+      "dates": "2020 – 2024"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-brackets",
+      "role": "Associate Software Engineer",
+      "role_variants": [
+        "Associate Software Engineer",
+        "Associate Software Engineer (Backend & Ops)"
+      ],
+      "company": "Brackets Private Limited",
+      "location": "International",
+      "dates": "July 2024 – Aug 2025",
+      "technical": true,
+      "bullets": [
+        {
+          "id": "exp-brackets-1",
+          "domains": ["backend", "fullstack"],
+          "tags": ["Python", "Django", "FastAPI", "Node.js", "PostgreSQL", "REST APIs", "SQL"],
+          "text": "Designed and maintained RESTful APIs for data-centric web applications using Python (Django, FastAPI), Node.js, and PostgreSQL.",
+          "metrics": []
+        },
+        {
+          "id": "exp-brackets-2",
+          "domains": ["fullstack", "frontend"],
+          "tags": ["React", "Vue 3", "TypeScript", "JavaScript", "Context API", "WebSockets", "SQL"],
+          "text": "Developed full-stack client solutions across presentation, application logic, and data layers using React (Hooks, Context API), Vue 3, TypeScript, Python, and Node.js from specification to operational deployment.",
+          "metrics": []
+        },
+        {
+          "id": "exp-brackets-3",
+          "domains": ["frontend"],
+          "tags": ["React", "TypeScript", "Hooks", "Context API", "WebSockets", "Design Systems"],
+          "text": "Shipped responsive frontend screens and managed complex client states with performance-tuned React hooks, modular design systems, and interactive WebSocket data streams.",
+          "metrics": []
+        },
+        {
+          "id": "exp-brackets-4",
+          "domains": ["ai", "backend", "fullstack"],
+          "tags": ["LangGraph", "LangChain", "Anthropic API", "Claude", "OpenAI API", "LLM", "DoctorIQ"],
+          "text": "Implemented production generative AI features — conversational and multi-step agents using LangGraph, LangChain, Anthropic API (Claude), and OpenAI API — automating workflows, extracting structured data from unstructured sources, and achieving a 70% productivity gain on DoctorIQ.",
+          "metrics": ["70% productivity gain on DoctorIQ"]
+        },
+        {
+          "id": "exp-brackets-5",
+          "domains": ["devops", "backend"],
+          "tags": ["Bash", "Shell", "Python", "Automation", "Reliability"],
+          "text": "Automated operational workflows using Shell/Bash and Python scripts, reducing manual effort and improving system reliability by 70%.",
+          "metrics": ["70% improvement in system reliability"]
+        },
+        {
+          "id": "exp-brackets-6",
+          "domains": ["devops", "fullstack", "backend"],
+          "tags": ["GitLab CI", "GitHub Actions", "YAML", "CI/CD", "gitStream", "Git Flow", "Auto-merge"],
+          "text": "Built and optimised CI/CD pipelines (GitLab CI, GitHub Actions YAML) with git flow strategies, implementing auto-merge workflows and automated review assignment (gitStream) to improve delivery velocity.",
+          "metrics": []
+        },
+        {
+          "id": "exp-brackets-7",
+          "domains": ["devops", "backend", "fullstack"],
+          "tags": ["Docker", "AWS", "EC2", "S3", "Lambda", "GCP", "Containers", "Bash", "Python"],
+          "text": "Managed Docker container lifecycles (build, tag, version, deploy) across AWS (EC2, S3, Lambda) and GCP production environments, improving scalability and deployment consistency.",
+          "metrics": []
+        },
+        {
+          "id": "exp-brackets-8",
+          "domains": ["devops", "backend", "fullstack", "ai"],
+          "tags": ["SonarQube", "Linting", "pytest", "Postman", "Code Review", "Quality Gates", "Branch Protection"],
+          "text": "Implemented automated quality and security gates (SonarQube analysis, linting, branch protection rules) alongside tested, documented TypeScript and Python code (70%+ pytest coverage, Postman API testing, systematic PR code reviews).",
+          "metrics": ["70%+ pytest coverage"]
+        },
+        {
+          "id": "exp-brackets-9",
+          "domains": ["devops"],
+          "tags": ["DORA Metrics", "Deployment Frequency", "Lead Time", "MTTR", "Monitoring"],
+          "text": "Created and maintained DORA Metrics tracking (deployment frequency, lead time, failure rate, MTTR) to provide delivery performance visibility.",
+          "metrics": []
+        },
+        {
+          "id": "exp-brackets-10",
+          "domains": ["fullstack", "backend", "frontend", "ai", "devops"],
+          "tags": ["Agile", "Scrum", "Jira", "ClickUp", "Documentation", "Claude Code", "Cursor", "GitHub Copilot"],
+          "text": "Collaborated in Agile/Scrum teams using Jira and ClickUp, delivered technical documentation and stakeholder demos, and leveraged AI-assisted development tools (Claude Code, Cursor, GitHub Copilot) with active tech watch on LLM frameworks.",
+          "metrics": []
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-vif",
+      "name": "VIF",
+      "subtitle_variants": {
+        "fullstack": "Multi-Cloud Real-Time Platform",
+        "backend": "Full-Stack TypeScript & FastAPI Platform",
+        "devops": "CI/CD, Docker & DORA Dashboard",
+        "frontend": "Cross-Platform TypeScript & FastAPI App",
+        "ai": "Real-Time Cloud Platform"
+      },
+      "dates": "Jan 2026 – Present",
+      "role": "Project Lead",
+      "domains": ["fullstack", "backend", "devops", "frontend"],
+      "technologies": ["FastAPI", "Python", "TypeScript", "React Native", "PostgreSQL", "PostGIS", "Docker", "GitLab CI", "AWS", "JWT"],
+      "bullets": [
+        {
+          "id": "proj-vif-1",
+          "domains": ["fullstack", "backend", "frontend"],
+          "tags": ["FastAPI", "TypeScript", "React Native", "PostgreSQL", "PostGIS", "JWT", "REST APIs"],
+          "text": "Project Lead: architected the full solution stack end-to-end from client requirements to deployed cloud product — FastAPI REST APIs, TypeScript/React Native frontend, PostgreSQL/PostGIS database, JWT authentication, tests, code reviews, and technical documentation."
+        },
+        {
+          "id": "proj-vif-2",
+          "domains": ["devops", "fullstack", "backend"],
+          "tags": ["Docker", "GitLab CI", "AWS", "DORA Metrics", "Git Flow", "CI/CD"],
+          "text": "Project Lead: configured git flows for a cross-functional team, containerised application tiers with Docker, automated GitLab CI/CD delivery on AWS, tracked DORA Metrics across releases, and managed cloud deployment stability."
+        }
+      ]
+    },
+    {
+      "id": "proj-brackets-genie",
+      "name": "Brackets Genie",
+      "subtitle_variants": {
+        "ai": "Multi-Agent LLM Orchestration & Voice AI",
+        "fullstack": "Enterprise GenAI Integration",
+        "frontend": "Real-Time AI Calling Agent Dashboard",
+        "backend": "Agentic Orchestration Backend",
+        "devops": "Real-Time AI Service"
+      },
+      "dates": "",
+      "role": "Software Engineer",
+      "domains": ["ai", "fullstack", "frontend", "backend"],
+      "technologies": ["Python", "FastAPI", "React", "TypeScript", "LangGraph", "LangChain", "Anthropic API (Claude)", "OpenAI API", "WebSockets", "AWS"],
+      "bullets": [
+        {
+          "id": "proj-genie-1",
+          "domains": ["ai", "backend", "fullstack"],
+          "tags": ["LangGraph", "LangChain", "Anthropic API", "Claude", "OpenAI API", "FastAPI", "WebSockets"],
+          "text": "Architected a production multi-agent generative AI system using LangGraph, LangChain, Anthropic API (Claude), and OpenAI API to orchestrate LLMs for real-time data rectification and automatically structuring business data from voice calls."
+        },
+        {
+          "id": "proj-genie-2",
+          "domains": ["frontend", "fullstack"],
+          "tags": ["React", "TypeScript", "WebSockets", "AWS", "Real-Time UI"],
+          "text": "Architected a real-time call automation dashboard in React and TypeScript, managing dynamic UI states to stream user logs, call telemetry, and secure system variables over stable WebSocket connections on AWS."
+        }
+      ]
+    },
+    {
+      "id": "proj-doctoriq",
+      "name": "DoctorIQ",
+      "subtitle_variants": {
+        "ai": "AI Healthcare LLM Pipeline with Prompt Engineering & RAG",
+        "backend": "AI Healthcare Backend",
+        "devops": "Cloud Container Deployment & Automation",
+        "fullstack": "AI Healthcare Pipeline"
+      },
+      "dates": "",
+      "role": "Software Engineer",
+      "domains": ["ai", "backend", "devops"],
+      "technologies": ["Python", "Django", "Django REST", "PostgreSQL", "Celery", "Anthropic API", "OpenAI API", "Gemini Pro", "RAG", "Docker", "AWS (EC2, S3, Lambda)", "CI/CD"],
+      "bullets": [
+        {
+          "id": "proj-doctoriq-1",
+          "domains": ["ai", "backend"],
+          "tags": ["Python", "Anthropic API", "OpenAI API", "Gemini Pro", "RAG", "Prompt Engineering", "Django REST", "PostgreSQL"],
+          "text": "Implemented a production LLM pipeline with iterative prompt engineering, RAG, and Anthropic/OpenAI/Gemini Pro API integrations to automate structured medical report generation from clinical notes — achieving a 70% reduction in processing time."
+        },
+        {
+          "id": "proj-doctoriq-2",
+          "domains": ["devops", "backend"],
+          "tags": ["Docker", "AWS", "EC2", "S3", "Lambda", "Celery", "Bash", "Python", "CI/CD"],
+          "text": "Created and optimised Docker containers for AWS production services (EC2, S3, Lambda, Celery), with Shell/Python operational automation scripts, CI/CD integration, and post-deployment stability management."
+        }
+      ]
+    },
+    {
+      "id": "proj-trinity",
+      "name": "Trinity Dev-Web",
+      "subtitle_variants": {
+        "fullstack": "Full Lifecycle Supply Chain Web Application",
+        "backend": "API Excellence & Tested Backend",
+        "frontend": "Supply Chain Inventory Management Portal",
+        "devops": "Full CI/CD Software Factory Pipeline",
+        "ai": "Tested Full-Stack Web Platform"
+      },
+      "dates": "",
+      "role": "Software Engineer",
+      "domains": ["fullstack", "backend", "frontend", "devops"],
+      "technologies": ["React 18", "TypeScript", "CSS Modules", "Django REST", "PostgreSQL", "Docker", "Docker Compose", "Nginx", "GitLab CI", "SonarQube", "pytest", "Postman", "Linux"],
+      "bullets": [
+        {
+          "id": "proj-trinity-1",
+          "domains": ["fullstack", "backend"],
+          "tags": ["React 18", "TypeScript", "Django REST", "PostgreSQL", "pytest", "Postman", "SonarQube", "CI/CD"],
+          "text": "Delivered a complete full-stack web application across presentation (React 18/TypeScript), business logic (Django REST), and data layers (PostgreSQL) with 70%+ full-stack test coverage (90%+ on core backend APIs), Postman documentation, and SonarQube quality gates."
+        },
+        {
+          "id": "proj-trinity-2",
+          "domains": ["frontend", "fullstack"],
+          "tags": ["React", "TypeScript", "CSS Modules", "Django REST", "Charts"],
+          "text": "Developed an administrative Supply Chain Inventory Management interface in React, TypeScript, and CSS Modules to handle multi-tenant payload sorting filters, invoicing data sheets, and analytical charts."
+        },
+        {
+          "id": "proj-trinity-3",
+          "domains": ["devops"],
+          "tags": ["GitLab CI", "Docker", "Docker Compose", "SonarQube", "Nginx", "Linux", "Linting"],
+          "text": "Built a complete Software Factory CI/CD pipeline: automated builds, SonarQube quality gates, linting, multi-environment deployment, health checks, and containerised production delivery via Nginx and Docker Compose on Linux."
+        }
+      ]
+    },
+    {
+      "id": "proj-time-manager",
+      "name": "Time Manager",
+      "subtitle_variants": {
+        "fullstack": "Full-Stack Business Application",
+        "frontend": "Real-Time Resource Tracking Dashboard",
+        "backend": "Real-Time High-Concurrency Tracking Backend",
+        "devops": "Role-Based Tracking System"
+      },
+      "dates": "",
+      "role": "Software Engineer",
+      "domains": ["fullstack", "frontend", "backend"],
+      "technologies": ["Elixir", "Phoenix", "Vue 3", "React", "JavaScript", "PostgreSQL", "JWT", "RBAC", "WebSockets"],
+      "bullets": [
+        {
+          "id": "proj-tm-1",
+          "domains": ["fullstack", "frontend"],
+          "tags": ["Vue 3", "Elixir", "Phoenix", "PostgreSQL", "JWT", "RBAC"],
+          "text": "Developed a complete internal business application (attendance, clock-in/out, time logging) with a Vue 3 reusable component frontend, state management, REST API integration, and Elixir/Phoenix + PostgreSQL backend with JWT/RBAC."
+        },
+        {
+          "id": "proj-tm-2",
+          "domains": ["backend", "frontend"],
+          "tags": ["Elixir", "Phoenix", "React", "Custom Hooks", "WebSockets", "PostgreSQL"],
+          "text": "Built a high-concurrency role-based resource tracking engine using Elixir/Phoenix functional programming and real-time sockets, paired with responsive React dashboard grids and custom hooks to optimise rendering loops."
+        }
+      ]
+    },
+    {
+      "id": "proj-ledgeroo",
+      "name": "Ledgeroo",
+      "subtitle_variants": {
+        "backend": "Secure FinTech Backend",
+        "devops": "Cloud Container Deployments & CI/CD",
+        "fullstack": "FinTech Payment Platform"
+      },
+      "dates": "",
+      "role": "Software Engineer",
+      "domains": ["backend", "devops"],
+      "technologies": ["Django", "PostgreSQL", "Stripe", "Docker", "AWS (EC2, S3, Lambda)", "Celery", "CI/CD"],
+      "bullets": [
+        {
+          "id": "proj-ledgeroo-1",
+          "domains": ["backend", "devops"],
+          "tags": ["Django", "PostgreSQL", "Stripe", "AWS", "Docker", "CI/CD", "Security"],
+          "text": "Architected a resilient FinTech backend using Django and PostgreSQL with encrypted transaction handling, Stripe payment integration, optimised Docker containers on AWS, and automated CI/CD deployment."
+        }
+      ]
+    },
+    {
+      "id": "proj-tamiami-freshie",
+      "name": "Tamiami Fitness & Freshie",
+      "subtitle_variants": {
+        "cloud": "Multi-Cloud AWS & GCP AI Deployments",
+        "backend": "Digital Lead Engine & Calling Hub",
+        "fullstack": "AWS/GCP Cloud AI Deployments",
+        "ai": "Dialogflow & Computer Vision Cloud Systems",
+        "devops": "Multi-Cloud Serverless Deployments"
+      },
+      "dates": "",
+      "role": "Software Engineer",
+      "domains": ["backend", "fullstack", "ai", "devops"],
+      "technologies": ["Node.js", "Express", "JavaScript", "Dialogflow", "AWS Lambda", "DynamoDB", "GCP", "Docker", "Computer Vision"],
+      "bullets": [
+        {
+          "id": "proj-tamiami-1",
+          "domains": ["backend", "ai", "fullstack"],
+          "tags": ["Node.js", "Express", "Dialogflow", "Docker", "NLP"],
+          "text": "Designed backend integration architectures and dashboard control routes in Node.js/Express for a customer registration agent, processing natural language parameters via Dialogflow to auto-route member accounts."
+        },
+        {
+          "id": "proj-tamiami-2",
+          "domains": ["devops", "fullstack", "ai"],
+          "tags": ["AWS Lambda", "DynamoDB", "GCP", "Dialogflow", "Computer Vision"],
+          "text": "Deployed production AI and computer vision systems across both AWS and GCP, leveraging AWS Lambda, DynamoDB (NoSQL), and Dialogflow for multi-cloud scalability."
+        }
+      ]
+    },
+    {
+      "id": "proj-devsecops-practice",
+      "name": "DevSecOps CI/CD Pipeline Practice",
+      "subtitle_variants": {
+        "devops": "Automated Quality Gates & Git Flow Enforcement"
+      },
+      "dates": "",
+      "role": "DevOps Engineer",
+      "domains": ["devops"],
+      "technologies": ["GitLab CI", "GitHub Actions YAML", "gitStream", "SonarQube", "Bash"],
+      "bullets": [
+        {
+          "id": "proj-devsecops-1",
+          "domains": ["devops"],
+          "tags": ["GitLab CI", "GitHub Actions", "gitStream", "SonarQube", "Bash", "SAST", "Git Flow"],
+          "text": "Implemented DevSecOps pipeline practices including automated SAST-equivalent code quality scanning (SonarQube), git flow enforcement, auto-merge workflows (gitStream), and Bash scripting for system automation."
+        }
+      ]
+    }
+  ],
+  "skills": {
+    "languages": [
+      "Python",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "Elixir",
+      "Shell/Bash",
+      "SQL",
+      "HTML5",
+      "CSS3"
+    ],
+    "frontend": [
+      "React 18",
+      "React Hooks",
+      "Context API",
+      "React Native",
+      "Vue 3",
+      "Tailwind CSS",
+      "CSS Modules",
+      "Responsive Design"
+    ],
+    "backend": [
+      "FastAPI",
+      "Django",
+      "Django REST Framework",
+      "Flask",
+      "Node.js",
+      "Express",
+      "Phoenix",
+      "RESTful APIs",
+      "WebSockets",
+      "JWT",
+      "RBAC",
+      "Celery",
+      "Pydantic",
+      "Stripe",
+      "Pandas"
+    ],
+    "ai_engineering": [
+      "LangGraph",
+      "LangChain",
+      "Anthropic API (Claude)",
+      "OpenAI API",
+      "Gemini Pro",
+      "Prompt Engineering",
+      "RAG",
+      "Multi-Agent Pipelines",
+      "LLM Orchestration",
+      "Dialogflow",
+      "Computer Vision",
+      "MCP (awareness)",
+      "Claude Code",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "databases": [
+      "PostgreSQL",
+      "PostGIS",
+      "MySQL",
+      "MongoDB",
+      "DynamoDB",
+      "Redis"
+    ],
+    "cloud_devops": [
+      "AWS (EC2, S3, Lambda, Bedrock, SageMaker)",
+      "GCP",
+      "Azure (learning)",
+      "Docker",
+      "Docker Compose",
+      "Kubernetes (basics)",
+      "Terraform (early hands-on, learning)",
+      "Nginx",
+      "Linux Administration"
+    ],
+    "cicd_quality": [
+      "GitLab CI/CD",
+      "GitHub Actions (YAML)",
+      "gitStream",
+      "Auto-merge workflows",
+      "DORA Metrics",
+      "SonarQube",
+      "Linting",
+      "Code Quality Gates",
+      "SAST concepts",
+      "pytest",
+      "Postman",
+      "Git"
+    ],
+    "methods_tools": [
+      "Agile/Scrum",
+      "Jira",
+      "ClickUp",
+      "Technical Documentation",
+      "VS Code"
+    ]
+  },
+  "qualities": {
+    "en": [
+      "Autonomy & Proactive Initiative",
+      "Technical Rigor & Detail",
+      "Ownership & Fast Learner",
+      "Teamwork & Communication"
+    ],
+    "fr": [
+      "Autonomie & Initiative",
+      "Rigueur & Curiosité Technique",
+      "Force de Proposition",
+      "Travail en Équipe & Communication"
+    ]
+  },
+  "languages_spoken": {
+    "en": [
+      "English (C1 – Fluent / Technical)",
+      "French (B1.1 – Intermediate)",
+      "Urdu (Native)"
+    ],
+    "fr": [
+      "Anglais (C1 – Courant / Technique)",
+      "Français (B1.1 – Intermédiaire)",
+      "Ourdou (Langue maternelle)"
+    ]
+  },
+  "hobbies": {
+    "en": [
+      "Poetry",
+      "Photography",
+      "Fitness & Gym"
+    ],
+    "fr": [
+      "Poésie",
+      "Photographie",
+      "Sport & Fitness"
+    ]
+  }
+}

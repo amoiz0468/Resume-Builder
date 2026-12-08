@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --studio-bg: #f6f8fb;
+    --studio-canvas: #edf1f7;
+    --studio-ink: #0f172a;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--studio-bg);
+    color: var(--studio-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Subtle architectural dot grid for the live A4 studio canvas */
+.studio-canvas-grid {
+  background-color: #eef2f6;
+  background-image: radial-gradient(rgba(100, 116, 139, 0.24) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+/* Realistic multi-layered paper elevation for the A4 CV sheet */
+.cv-paper-shadow {
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.06),
+    0 12px 32px -8px rgba(15, 23, 42, 0.14),
+    0 24px 60px -16px rgba(15, 23, 42, 0.12),
+    0 0 0 1px rgba(15, 23, 42, 0.07);
+}
+
+/* Executive serif typography strictly for the A4 CV preview */
+.cv-paper {
+  font-family: Georgia, "Times New Roman", "Liberation Serif", serif;
+  color: #111827;
+  background: #ffffff;
+}
+
+/* Clean custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.65);
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  body * {
+    visibility: hidden;
+  }
+  #cv-a4-sheet,
+  #cv-a4-sheet * {
+    visibility: visible;
+  }
+  #cv-a4-sheet {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 210mm !important;
+    height: 297mm !important;
+    box-shadow: none !important;
+    transform: none !important;
+  }
+}

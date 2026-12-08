@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.next-verify/
+data/applications.db
+data/applications.db-shm
+data/applications.db-wal
+data/saved-cvs/
